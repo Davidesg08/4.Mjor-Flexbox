@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox 2</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+
+        #contenedor {
+            height: 300px;
+            border: 2px solid blue;
+            background-color: aqua; 
+            justify-content:space-between;
+            display: flex;
+            align-items: stretch;
+            flex-wrap: wrap;
+        }
+        .hijo {
+            background-color: pink;
+            border: 2px dotted red;
+        }
+
+        #h1 {
+            width: 100%;
+        } 
+        #h2,#h3 {
+            width: 50%;
+        }
+        header {
+            color: white;
+             height: 200px;
+             display: flex;
+             justify-content: center;
+             align-items: center;
+             background-image: url(https://picazodenova.com/sites/default/files/img-blog/seguros-para-talleres-mecanicos.jpg);
+             background-size: cover;
+            }
+        nav {
+            background-color: brown;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+        nav a {
+            text-decoration: none;
+            color: antiquewhite;
+            text-shadow: 3px 3px 3px black;
+        }
+        nav a:hover {
+                font-weight: bold;color: yellow;
+        }
+        nav a:active {
+                font-weight: bold;color: green;
+            }
+        #contenedor-quienes-somos {display: flex;
+            border: 2px solid red;
+            justify-content: space-around;}
+        #texto-quienes-somos, #imagen-quienes-somos {
+                width: 40%;
+        }
+        .titulo {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            text-shadow: 3px 3px 3px brown;
+            padding: 10px;
+        }
+        /* Seccion nuestos clientes */
+        #section {
+                padding: 10px;
+        }
+        #nuestros-clientes {
+                background-color: antiquewhite;
+        }
+        #contenedor-nuestros-clientes {
+                display: flex;
+                border: 2px solid blue;
+                justify-content: space-around;
+        }
+        .cliente img {
+                    width: 33%;
+                    border-radius: 50%;
+        }
+        .cliente {
+                box-shadow: 3px 3px 3px black;
+                width: 25%;
+                border-radius: 5px;
+                text-align: center;
+                background-color: azure;
+                
+        }
+        .cliente p {
+            font-style: italic;
+        }
+        #contenedor-donde-estamos {
+            display: flex;
+        }
+        footer {
+                display: flex;
+                background-color: lightblue;
+                padding: 30px;
+                justify-content: space-around;
+                color: white;
+                font-family: Arial, Helvetica, sans-serif;
+        }
+        footer div {
+                width: 30%;
+        }
+        footer div h2 {
+                text-align: center;
+        }
+        footer  a {
+            text-decoration: none;
+            color: white;
+        }
+        #nuestros-servicios {
+                background-color: antiquewhite;
+        }
+        #contenedor-nuestros-servicios {
+                border: 2px solid darkseagreen;
+                display: flex;
+                padding: 10px;
+                flex-wrap: wrap;
+                justify-content: space-around;
+        }
+        .servicio {
+            width: 30%;
+            border: 2px solid blue;
+            text-align: center;
+
+        }
+        .servicio img {
+                width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <Header>
+        <h1>Talleres Bosco</h1>
+    </Header>
+    <nav>
+        <a class="item-menu" href="#">
+            Quienes somos
+        </a>
+        <a class="item-menu" href="#">
+            Donde estamos
+        </a>
+        <a class="item-menu" href="#">
+            Que vendemos
+        </a>
+        <a class="item-menu" href="#">
+            Contacto
+        </a>
+    </nav>
+     <section id="quienes-somos">
+        <h1 class="titulo">
+            Quienes somos
+        </h1>
+        <div id="contenedor-quienes-somos">
+          <p id="texto-quienes-somos" >
+            Somos una empresa de Alcázar fundada en 1995 Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias, magni error ducimus vero iure non exercitationem laborum architecto perferendis possimus soluta, facilis, ipsam quod saepe labore accusantium quidem esse inventore?
+          </p>
+          <img id="imagen-quienes-somos" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_hVSNvwtNO3BxpFzog5r9En4mYEhpRUPIlg&s" alt="">
+
+        </div>
+     </section>
+     <!--Seccion nuestros clientes-->
+     <section id="nuestros-clientes">
+        <h1 class="titulo">
+            Nuestros clientes
+        </h1>
+        <div id="contenedor-nuestros-clientes">
+            <div class="cliente"><img class="cliente-img" src="/images/9dd80452-501e-4fc9-8234-1893f2da2642_alta-libre-aspect-ratio_default_0.jpg" alt="">
+                <p>Son los mejores y mas baratos.</p></div>
+                <div class="cliente"><img class="cliente-img" src="/images/9dd80452-501e-4fc9-8234-1893f2da2642_alta-libre-aspect-ratio_default_0.jpg" alt="">
+                <p>Son los mejores y mas baratos.</p></div>
+                <div class="cliente"><img class="cliente-img" src="/images/9dd80452-501e-4fc9-8234-1893f2da2642_alta-libre-aspect-ratio_default_0.jpg" alt="">
+                <p>Son los mejores y mas baratos.</p></div>
+        </div>
+             <!--Fin de seccion nuestros clientes-->
+             <!--Seccion de donde estamos-->
+             <section id="donde-estmos">
+                <h1 class titulo>
+                    Donde estamos
+                </h1>
+                <div id="contenedor-donde-estamos">
+                    <div id="texto-donde-estamos"></div>
+                    <p>
+                        Estamos en avda de los institutos S/N
+                    </p>
+                    <p>13600 Álcazar de San Juan </p>
+                    <p>Ciudad Real ( España )</p>
+                
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1223.7187989776412!2d-3.217632412632839!3d39.38842238923701!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af0e6ea21917%3A0x4e25a295857ed7f3!2s%C3%81rea%20autocaravanas%20Alc%C3%A1zar!5e0!3m2!1ses!2ses!4v1765355039350!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <br>
+             </section>
+             <!--Fin de seccion de donde estamos-->
+             <!--Seccion nuestros sevicios-->
+             <section id="nuestros-servicios">
+                <h1 class="titulo">
+                    Nuestros servicios
+                </h1>
+                <div id="contenedor-nuestros-servicios">
+                    <div class="servicio">
+                        <p>Equilibrado de ruedas</p>
+                        <img src="https://www.barum-tyres.com/adobe/dynamicmedia/deliver/dm-aid--235bc7fe-dcbd-4a07-a153-eefa72ce93ca/barum-tyre-testing-in-workshop-stock.jpg?quality=85&preferwebp=true" alt="">
+                    </div>
+                      <div class="servicio">
+                        <p>Cambio de acete</p>
+                        <img src="https://imagescdn.rimac.com/blt2d686f764e702628/67b751179bea6d53fe4921c9/que-es-el-aceite-del-motor.jpg" alt="">
+                    </div>
+                      <div class="servicio">
+                        <p>Reparaciones del motor</p>
+                        <img src="https://img.freepik.com/foto-gratis/mecanico-reparando-coche-taller_329181-11800.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+                    </div>
+                      <div class="servicio">
+                        <p>Repuestos</p>
+                        <img src="https://blog.desguaceslacabana.com/wp-content/uploads/2017/01/piezas-coche-1.jpg" alt="">
+                    </div>
+                      <div class="servicio">
+                        <p>Cambio de chasis</p>
+                        <img src="https://www.romacarabs.com/wp-content/uploads/2022/06/chasis-coche-Ford.jpg" alt="">
+                    </div>
+                      <div class="servicio">
+                        <p>Chapa y pintura</p>
+                        <img src="https://penedesautomocio.com/wp-content/uploads/2016/05/cabina.jpg" alt="">
+                    </div>
+                </div>
+             </section>
+            <!--Fin seccion nuestros sevicios-->
+             <footer>
+                <div id="redes-sociales">
+                    <h2>Redes sociales</h2>
+                    <ul>
+                        <li><a href="http://www.facebook.com/talleresbosco">Facebook</a></li>
+                        <li><a href="http://www.twiter.com/talleresbosco">X</a></li>
+                        <li><a href="http://www.instagram.com/talleresbosco">Instagram</a></li>
+                    </ul>
+                </div>
+                <div id="contacto">
+                    <h2>Contacto</h2>
+                    <p><a href="tel: 926-7624801">Tel: 926-7624801</a></p>
+                   <p> <a href="mail">Email: talleresbosco@gmail.com</a></p>
+                   <p>Direccion: Avda.Los institutos S/N</p>
+                </div>
+                <div>
+                    <h2 id="aviso-legal">Aviso legal</h2>
+                    <p>Todo el contennido esta protegido por copyright y es propiedadad de talleres bosco.</p>
+                </div>
+             </footer>
+
+
+
+     
+      </div>
+</body>       
+</html>
